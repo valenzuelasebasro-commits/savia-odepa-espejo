@@ -1514,6 +1514,21 @@
   "url": "/wp-content/uploads/2026/11/Boletin_Diario_de_Frutas_y_Hortalizas_20261201.xlsx",
   "via": "pagina"
  },
+ "Boletin_Diario_de_Frutas_y_Hortalizas_20261203.xlsx": {
+  "bytes": 354932,
+  "dataDate": "2026-12-03",
+  "file": "Boletin_Diario_de_Frutas_y_Hortalizas_20261203.xlsx",
+  "ins": 959,
+  "loads": 1,
+  "pub": "2026-12-03",
+  "rows": 959,
+  "same": 0,
+  "status": "ok",
+  "ts": "2026-12-03T15:32:18.925826+00:00",
+  "upd": 0,
+  "url": "/wp-content/uploads/2026/12/Boletin_Diario_de_Frutas_y_Hortalizas_20261203.xlsx",
+  "via": "pagina"
+ },
  "Boletin_Diario_de_Frutas_y_Hortalizas_25112026.xlsx": {
   "bytes": 368933,
   "dataDate": "2026-11-25",
