@@ -1,4 +1,19 @@
 {
+ "Boletin-Diario-de-Frutas-y-Hortalizas_04122026.xlsx": {
+  "bytes": 372629,
+  "dataDate": "2026-12-04",
+  "file": "Boletin-Diario-de-Frutas-y-Hortalizas_04122026.xlsx",
+  "ins": 863,
+  "loads": 1,
+  "pub": "2026-12-04",
+  "rows": 863,
+  "same": 0,
+  "status": "ok",
+  "ts": "2026-12-05T04:10:19.829306+00:00",
+  "upd": 0,
+  "url": "/wp-content/uploads/2026/12/Boletin-Diario-de-Frutas-y-Hortalizas_04122026.xlsx",
+  "via": "pagina"
+ },
  "BoletinDiarioFrutasHortalizas-07092026.xlsx": {
   "bytes": 365582,
   "dataDate": "2026-09-07",
