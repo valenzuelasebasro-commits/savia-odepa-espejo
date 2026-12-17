@@ -1,16 +1,16 @@
 {
- "date": "2026-12-15",
- "registros": 81763,
- "archivos": 109,
+ "date": "2026-12-16",
+ "registros": 82535,
+ "archivos": 110,
  "desde": "2026-07-01",
- "hasta": "2026-12-15",
+ "hasta": "2026-12-16",
  "diasSinBoletin90": 6,
- "rojos": 7,
- "amarillos": 21,
- "verdes": 23,
- "alertasRM": 172,
- "crit": 20,
- "alta": 75,
- "media": 77,
- "bytes": 88440
+ "rojos": 10,
+ "amarillos": 20,
+ "verdes": 22,
+ "alertasRM": 176,
+ "crit": 26,
+ "alta": 76,
+ "media": 74,
+ "bytes": 87765
 }
