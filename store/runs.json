@@ -2,18 +2,6 @@
  {
   "action": "parse",
   "err": 0,
-  "ins": 0,
-  "ok": 0,
-  "registros": 50948,
-  "same": 0,
-  "skip": 70,
-  "skip_err": 0,
-  "ts": "2026-10-15T23:21:34.911943+00:00",
-  "upd": 0
- },
- {
-  "action": "parse",
-  "err": 0,
   "ins": 742,
   "ok": 1,
   "registros": 51690,
@@ -2397,6 +2385,18 @@
   "skip": 116,
   "skip_err": 0,
   "ts": "2026-12-25T19:09:31.146490+00:00",
+  "upd": 0
+ },
+ {
+  "action": "parse",
+  "err": 0,
+  "ins": 0,
+  "ok": 0,
+  "registros": 87658,
+  "same": 0,
+  "skip": 116,
+  "skip_err": 0,
+  "ts": "2026-12-25T23:29:33.633443+00:00",
   "upd": 0
  }
 ]
